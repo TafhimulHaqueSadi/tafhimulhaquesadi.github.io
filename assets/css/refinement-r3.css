@@ -1,0 +1,46 @@
+/* R3: Editorial presentation; existing academic data remains authoritative. */
+.home-page .academic-biography {max-width:76ch; font-size:1.075rem;line-height:1.78;}
+.home-page .academic-biography p {margin:0 0 1.15em;}
+.home-page .academic-biography p:last-child {margin-bottom:0;}
+.home-page .home-main .academic-section + .academic-section {margin-top:38px;padding-top:25px;border-top:0;}
+.home-page .interest-list--editorial {list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;padding:0;}
+.home-page .interest-item {position:relative;display:flex;align-items:center;gap:13px;min-height:64px;padding:10px 0;border:0;border-bottom:1px solid var(--color-border);background:none;box-shadow:none;border-radius:0;}
+.home-page .interest-item::after {content:'';position:absolute;bottom:-1px;left:0;width:100%;height:1px;background:var(--brand-terracotta);transform:scaleX(0);transform-origin:left;transition:transform .45s ease;}
+.home-page .interest-item:hover::after {transform:scaleX(1);}
+.home-page .interest-icon {background:none;border:0;color:var(--color-link);flex:0 0 34px;transition:transform .35s ease;}
+.home-page .interest-item:hover .interest-icon {transform:translateY(-3px);}
+.home-page .interest-copy .academic-index,.home-page .skill-group-heading .academic-index,.education-page .edu-index,.experience-page .exp-index,.education-page .edu-section-heading>span,.experience-page .exp-section-heading>span,.publications-page .pub-group h2>span {display:none;}
+.home-page .skill-groups {display:block;list-style:none;padding:0;margin:0;}
+.home-page .skill-group {display:grid;grid-template-columns:minmax(125px, .65fr) minmax(0,1.6fr);gap:14px;padding:17px 0;border:0;border-bottom:1px solid var(--color-border);background:none;box-shadow:none;}
+.home-page .skill-group-title {font-size:1rem;line-height:1.45;margin:0;}
+.home-page .skill-list {display:flex;flex-wrap:wrap;gap:7px 0;list-style:none;margin:0;padding:0;}
+.home-page .skill-item {border:0;border-radius:0;background:none;box-shadow:none;padding:0 10px;line-height:1.5;font-size:.96rem;}
+.home-page .skill-item:not(:last-child) {border-right:1px solid var(--color-border);}
+.home-page .skill-item:hover {color:var(--color-link);background:none;transform:none;}
+.education-page .edu-section-heading,.experience-page .exp-section-heading {padding-bottom:12px;}
+.education-page .edu-period,.experience-page .exp-period {padding-block:25px;}
+.education-page .edu-record,.experience-page .exp-record {padding-block:25px;}
+.education-page .edu-grade {background:none;box-shadow:none;border-left:1px solid var(--color-border);padding:8px 0 8px 12px;}
+.education-page .edu-grade strong {font-size:1.65rem;}
+.education-page .edu-status,.experience-page .exp-status {background:none;border:0;padding:0;font-weight:600;letter-spacing:.025em;}
+.education-page .edu-entry--ongoing .edu-grade {background:none;}
+.experience-page .exp-responsibilities {gap:12px;}
+.experience-page .exp-responsibilities li {padding-left:17px;}
+.experience-page .exp-responsibilities li::before {width:9px;height:1px;transform:none;top:.75em;}
+.r3-pub-index {display:flex;flex-wrap:wrap;gap:8px 18px;border-bottom:1px solid var(--color-border);padding:8px 0 15px;margin-bottom:18px;font-size:.94rem;}
+.r3-pub-index a {min-height:34px;display:inline-flex;align-items:center;}
+.pub-group h2 {scroll-margin-top:calc(var(--header-height) + 24px);}
+.r1-layout .academic-main .pub-controls {background:none;padding:14px 0;gap:12px;}
+.pub-entry .pub-body h3 {font-size:clamp(1.12rem,1.7vw,1.34rem);line-height:1.45;}
+.pub-entry .pub-authors {font-size:.96rem;line-height:1.55;}
+.pub-entry .pub-venue {font-size:.94rem;line-height:1.55;}
+.pub-entry .pub-year {font-variant-numeric:tabular-nums;border-right:0;}
+.pub-entry .pub-flags span {background:none;padding:0 8px;margin-bottom:8px;}
+.pub-entry .pub-body {position:relative;padding-left:14px;border-left:1px solid var(--color-border);}
+.pub-entry .pub-body::before {content:'';position:absolute;left:-1px;top:0;height:100%;width:2px;background:var(--brand-mineral);transform:scaleY(0);transform-origin:top;transition:transform .4s ease;}
+.pub-entry:hover .pub-body::before,.pub-entry:focus-within .pub-body::before {transform:scaleY(1);}
+@media(max-width:1024px){.home-page .skill-group {grid-template-columns:1fr;gap:8px;}.home-page .skill-item:first-child {padding-left:0;}}
+@media(max-width:767px){.home-page .interest-list--editorial {grid-template-columns:1fr;}.home-page .academic-biography {font-size:1rem;}.education-page .edu-period,.experience-page .exp-period {padding-block:18px 0;}.education-page .edu-record,.experience-page .exp-record {padding-block:12px 22px;}.pub-entry .pub-body {padding-left:10px;}.r3-pub-index {gap:4px 14px;}}
+@media(prefers-reduced-motion:reduce){.home-page .interest-item::after,.home-page .interest-icon,.pub-entry .pub-body::before {transition:none;}}
+@media print {.r3-pub-index {display:none;}.home-page .skill-group,.edu-entry,.exp-entry,.pub-entry {break-inside:avoid;}}
+.r3-pub-index a[hidden] {display:none!important;}

@@ -1,0 +1,62 @@
+# ============================================================
+# PERSONAL ACADEMIC WEBSITE
+# Git Ignore Configuration
+# ============================================================
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Development dependencies and cache
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Private academic materials
+private/
+private-review/
+private-review-assets/
+unpublished/
+drafts/
+
+# Local backups
+backups/
+phase2-legacy-backup-*/
+
+# Local development and testing
+.local/
+test-output/
+
+# Academic preparation records
+/PHASE3-README.txt
+/PHASE3-FINAL-README.txt
+/PHASE4-FINAL-README.txt
+/PHASE4-ASSET-MANIFEST.json
+
+# R8: local review evidence and obsolete development files
+/assets/achievement-review/
+/phase6-preview.html
+/PHASE*-README.txt
+/PHASE4-ASSET-MANIFEST.json
+/register-thesis-model.py

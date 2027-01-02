@@ -1,0 +1,67 @@
+/* R1 | shared editorial shell. Load after page-specific styles. */
+:root {
+ --container-wide: 1240px; --sidebar-width: 250px; --content-gap: 52px;
+ --portrait-width: 228px; --portrait-overlap: 46px; --banner-height: 120px;
+ --r1-inner-strip: 44px; --r1-main-max: 850px; --reading-measure: 76ch;
+ --text-page-title: clamp(2rem, 2.8vw, 2.375rem);
+ --text-section-title: clamp(1.5rem, 2.1vw, 1.75rem);
+ --text-profile-name: clamp(1.35rem, 2vw, 1.625rem);
+ --leading-body: 1.75;
+ --r1-strip-base: #183d38; --r1-strip-middle: #648f83; --r1-strip-accent: #b16a51;
+}
+[data-theme="dark"] { --r1-strip-base: #243b33; --r1-strip-middle: #52796b; --r1-strip-accent: #9e614d; }
+/* Simple colour planes, not an illustration. The narrow rules deliberately stop short of the edge. */
+.site-main > .r1-strip { position:relative; isolation:isolate; height:var(--r1-inner-strip); overflow:hidden; background:var(--r1-strip-base); border-bottom:1px solid var(--color-border); }
+.site-main > .r1-strip::before { content:"";position:absolute;inset:0; background:linear-gradient(108deg,transparent 0 61%,var(--r1-strip-middle) 61% 89%,var(--r1-strip-accent) 89% 100%); }
+.site-main > .r1-strip::after { content:"";position:absolute;left:max(16px,calc((100% - 1240px)/2 + 302px));right:5%;bottom:10px;height:1px;background:linear-gradient(90deg,transparent,#d5b481a6 20%,#d5b481a6 73%,transparent); }
+.home-page .site-main > .r1-strip {height:var(--banner-height)}
+.r1-layout.academic-layout {grid-template-columns:minmax(0,var(--sidebar-width)) minmax(0,var(--r1-main-max));gap:var(--content-gap); justify-content:center; align-items:start;}
+.r1-layout > .academic-main {padding-block:32px var(--spacing-page);width:100%;min-width:0;max-width:var(--r1-main-max);}
+.r1-layout > .profile-sidebar {padding-block:24px 16px; overflow-wrap:anywhere;}
+.home-page .r1-layout > .profile-sidebar--overlap {padding-block-start:0;margin-block-start:calc(-1 * var(--portrait-overlap));}
+.r1-layout .profile-portrait img {display:block;width:100%;height:auto;object-fit:contain;filter:none;}
+.r1-layout .profile-name {text-wrap:balance;line-height:1.24;}
+.r1-layout .profile-details {font-size:1rem;}
+.r1-layout .home-profile-actions {display:grid;gap:8px;max-width:var(--portrait-width);}
+.r1-layout .academic-main :where(p) {text-wrap:pretty;}
+.r1-layout .academic-main :where(p:not([class])) {max-width:var(--reading-measure);}
+.r1-layout .academic-main :where(figure,img,table) {max-width:100%;}
+.r1-layout .academic-main :is(.edu-hero,.exp-hero,.res-hero,.pub-hero,.pr-hero) {background:none;border:0;overflow:visible;padding:0 0 22px;position:relative;margin:0 0 22px;border-bottom:1px solid var(--color-border);}
+.r1-layout .academic-main :is(.edu-hero,.exp-hero,.res-hero,.pub-hero,.pr-hero)::after {content:"";position:absolute;bottom:-1px;left:0;width:56px;height:2px;background:var(--brand-terracotta);}
+.r1-layout .academic-main :is(.edu-hero-inner,.exp-hero-inner,.res-hero-inner,.pub-hero-inner,.pr-hero-inner) {display:block;width:100%;max-width:none;padding:0;margin:0;}
+.r1-layout .academic-main :is(.edu-art,.exp-art,.res-art,.pub-art,.pr-art) {display:none;}
+.r1-layout .academic-main :is(.edu-content,.exp-content,.res-content,.pub-content,.pr-content) {width:100%;max-width:none;padding:0;margin:0;}
+.r1-layout .academic-main :is(.edu-hero,.exp-hero,.res-hero,.pub-hero,.pr-hero) h1 {font-size:var(--text-page-title);line-height:1.2;}
+.r1-layout .academic-main :is(.edu-entry,.exp-entry) {grid-template-columns:125px minmax(0,1fr);gap:18px;}
+.r1-layout .academic-main .edu-record {grid-template-columns:minmax(0,1fr) 115px;gap:16px;padding-inline-start:18px;}
+.r1-layout .academic-main .exp-record {min-width:0;padding-inline-start:18px;}
+.r1-layout .academic-main .pub-controls {grid-template-columns:repeat(2,minmax(0,1fr));}
+.r1-layout .academic-main .pub-search {grid-column:1/-1;}
+.r1-layout .academic-main .pub-entry {grid-template-columns:88px minmax(0,1fr);gap:18px;}
+.r1-layout .academic-main .pub-year {overflow-wrap:anywhere;}
+.r1-layout .academic-main :is(.rw-work,.pr-work) {padding-block:32px;}
+.r1-layout .academic-main :is(.rw-figure,.pr-figure) img {object-fit:contain;filter:none;}
+.r1-layout .academic-main .table-scroll {max-width:100%;overflow-x:auto;}
+/* The text has priority. A full-width research figure is still possible within the reading column. */
+@media (min-width:768px) and (max-width:1024px) {
+ :root {--sidebar-width:210px;--portrait-width:196px;--content-gap:32px;--banner-height:106px;--portrait-overlap:36px;}
+ .r1-layout .academic-main :is(.edu-entry,.exp-entry) {grid-template-columns:1fr;gap:8px;}
+ .r1-layout .academic-main .edu-record {grid-template-columns:minmax(0,1fr) 100px;}
+ .r1-layout .academic-main :is(.rw-method,.rw-figgrid,.pr-stages) {grid-template-columns:minmax(0,1fr);}
+}
+@media (max-width:767px) {
+ :root {--sidebar-width:100%;--portrait-width:154px;--content-gap:24px;--banner-height:76px;--portrait-overlap:24px;--r1-inner-strip:30px;}
+ .r1-layout.academic-layout {grid-template-columns:minmax(0,1fr);}
+ .r1-layout > .profile-sidebar {position:relative;inset-block-start:auto;max-height:none;overflow:visible;padding-block:16px 0;}
+ .r1-layout > .academic-main {padding-block:8px var(--spacing-page);}
+ .r1-layout .home-profile-actions {margin-inline:auto;}
+ .r1-layout .academic-main :is(.edu-entry,.exp-entry,.pub-entry) {display:block;}
+ .r1-layout .academic-main .edu-record {grid-template-columns:minmax(0,1fr);}
+ .r1-layout .academic-main .pub-year {border:0;padding:0;margin-bottom:8px;}
+ .r1-layout .academic-main .pub-controls {grid-template-columns:minmax(0,1fr);padding:12px;}
+ .r1-layout .academic-main .pub-check {grid-column:auto;}
+ .site-main > .r1-strip::after {left:16px;bottom:7px;}
+}
+@media (max-width:380px) { :root {--portrait-width:144px;} }
+@media (forced-colors:active) { .site-main > .r1-strip {background:Canvas;border-bottom:1px solid CanvasText;} .site-main > .r1-strip::before,.site-main > .r1-strip::after {display:none;} }
+@media print { .site-main > .r1-strip {display:none;} .r1-layout.academic-layout {display:block;} .r1-layout > .profile-sidebar {position:static;margin:0!important;padding:0;max-height:none;overflow:visible;} .r1-layout > .academic-main {padding:0;} }

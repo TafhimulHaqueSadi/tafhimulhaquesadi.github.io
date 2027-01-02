@@ -1,0 +1,182 @@
+[
+  {
+    "path": "assets/images/profile/portrait.webp",
+    "bytes": 81944,
+    "sha256": "91de1e12e34deca579818b0b2217f5a06ba67104bf7eedadaaab3561b157e517",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/bio-mutclassnet/architecture.webp",
+    "bytes": 352930,
+    "sha256": "7af93e3288f8973c974f34958fe5a752fddc1bcecd2a562677462c03f3a2177a",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/bio-mutclassnet/attention-fusion.webp",
+    "bytes": 389672,
+    "sha256": "3fe8e97dced9c86141ea9d532d2875798e6aecdc7fdef9d803cea5997d5e98b4",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/bio-mutclassnet/preprocessing.webp",
+    "bytes": 263832,
+    "sha256": "997ee55178c4c612f4e8f0e234a0412e2f851fd6e626c514a3abac236b674dd9",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/litemicroformer/agacus.webp",
+    "bytes": 1093610,
+    "sha256": "54ed0a20c8419a0f1a10899cf2797a9ce7cc909bfc7e1edb0962e612fd5bb193",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/litemicroformer/architecture.webp",
+    "bytes": 428070,
+    "sha256": "0763dc7d39bac8aa3e02cc509d7150640d7532d11572d46356b3037c049b252b",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/research/litemicroformer/workflow.webp",
+    "bytes": 126100,
+    "sha256": "7bdc828997a65dd4ba9ccd821dfefa11195647e93c5bb7972660c2ce36498cf4",
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/publications/journals/litemicroformer.pdf",
+    "bytes": 3890084,
+    "sha256": "46f439848f7109bae8f2afff83d287a11754789941a1a4a8e3acc0196a4aa951",
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/publications/journals/bio-mutclassnet.pdf",
+    "bytes": 2438555,
+    "sha256": "bcda4eac2e0b73aab3ed9039fd24f482175890fc8ccd7a09f1fe09ee5aeb344e",
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/publications/journals/mri-eye-model-extraction.pdf",
+    "bytes": 759007,
+    "sha256": "4d412f7828e9f6f0b39293eaf3d1feabfb9a0bd7f7ef4cda1a7568a52501b9fe",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/magna-cum-laude/award.webp",
+    "bytes": 47870,
+    "sha256": "fd4991cd3d656b103ad508548082b058a16aee3b341a7d953e3a63e004580682",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/magna-cum-laude/covo_gift.webp",
+    "bytes": 71946,
+    "sha256": "e2786ff7c25d8623dfa88495de1b84ea0871b9d7acbc24b009e9653efe91a9bb",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/projects/student-feedback-sentiment/method.webp",
+    "bytes": 91798,
+    "sha256": "9833ee7808b39fcbf716693083b4f0a5193ef157a45d493d75c82ed09538fbd0",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/projects/blood-donation-management/er-diagram.webp",
+    "bytes": 47854,
+    "sha256": "b48db78c84c5ac5cefa1f7757e7f307ba52d674477de44c57b30d7bd1d2c5c7b",
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/cv/Tafhimul_Haque_Sadi_CV.pdf",
+    "bytes": 122878,
+    "sha256": "6d437ca4a82f2acb5f08b2e08db93ca06b63f3a7da99f562c3b2012dc4484f87",
+    "release": "public"
+  },
+  {
+    "path": "assets/images/thesis/model.webp",
+    "sha256": "b8860da5363a3c91990554d41a92141268851796ad5f49350177c4b303354735",
+    "bytes": 59416,
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/achievements/best-paper-award.pdf",
+    "sha256": "b7339f96c3b9b9d7a348050b4f21b1f6024c68f475ad38f1f8b8ceec84458717",
+    "bytes": 356768,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/best-paper-award.webp",
+    "sha256": "ef97a8b2326bc4be748c9a1ef7062f77a26eb741c91bfcc42125eab2e76d5103",
+    "bytes": 1562920,
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/achievements/best-thesis-poster.pdf",
+    "sha256": "19a92f2f53abbbec1936de6bdc6bfb3e6b3fd732a320666840ae8c92f4c926e1",
+    "bytes": 97441,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/best-thesis-poster.webp",
+    "sha256": "979cf0defce94ac213c855c18b62fa8a299917a60b48c8c0ecb554d7978954b8",
+    "bytes": 1079776,
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/achievements/cisco-it-essentials.pdf",
+    "sha256": "52deaa440f33b3dbf0d1c931e7a1cff866f46299d6ba320cc79518510f5beceb",
+    "bytes": 175153,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/cisco-it-essentials.webp",
+    "sha256": "0d8ff86efad98c57b7eadd0417fa3f7e0ab4edb12d06673c714dedb6a44304e4",
+    "bytes": 303544,
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/achievements/deans-list.pdf",
+    "sha256": "6531c69eedc93cc9d6983fc85624746b96e8c5dba44f68cb63489bc4a2382821",
+    "bytes": 387284,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/deans-list.webp",
+    "sha256": "0d9a7214c46723f1097b5327cf28a62d2fb8113d5a2767ed0f401995a43182af",
+    "bytes": 1411560,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/magma_token.webp",
+    "sha256": "82d2d71e715bb74e8113bda94a8f1bf01289e758ad1a92451515721c6d3d57dc",
+    "bytes": 33520,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/magna_received.webp",
+    "sha256": "774e5ea3a24f5a4db7a1c73ee547c1ff8f9e58fd4eec8e4e63e59d72338b53b7",
+    "bytes": 131472,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/poster_award_receiving.webp",
+    "sha256": "e47a2146a0f46f2f60d7e34b9114f9a913c34269413babfc31dcfa174b79915d",
+    "bytes": 299752,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/poster_presentation.webp",
+    "sha256": "a93b3847e08931970db6af5bd993361eb59e19832bb67671f47883f2ae254164",
+    "bytes": 147108,
+    "release": "public"
+  },
+  {
+    "path": "assets/documents/achievements/umygrace-presenter.pdf",
+    "sha256": "82f2e98ef1e13f24c858db22d21a1c818d468f4d5942dc97879aa5655e88272c",
+    "bytes": 311548,
+    "release": "public"
+  },
+  {
+    "path": "assets/images/achievements/evidence/umygrace-presenter.webp",
+    "sha256": "ca7234606db47392275c447f2f9cf18b05160a8c194131e1a134bc6c71bacd53",
+    "bytes": 1440034,
+    "release": "public"
+  }
+]

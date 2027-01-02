@@ -1,0 +1,63 @@
+[
+    {
+        "id": "msc-cs",
+        "degree": "Master of Science in Computer Science (MSc)",
+        "institution": "American International University-Bangladesh",
+        "location": "Dhaka, Bangladesh",
+        "startDate": "2026-01",
+        "endDate": null,
+        "status": "Final Semester",
+        "grade": {
+            "label": "CGPA",
+            "value": 3.88,
+            "scale": 4
+        },
+        "distinction": null
+    },
+    {
+        "id": "bsc-cse",
+        "degree": "Bachelor of Science in Computer Science and Engineering (BSc)",
+        "institution": "American International University-Bangladesh",
+        "location": "Dhaka, Bangladesh",
+        "startDate": "2022",
+        "endDate": "2025-12",
+        "status": "Completed",
+        "grade": {
+            "label": "CGPA",
+            "value": 3.8,
+            "scale": 4
+        },
+        "distinction": "Magna Cum Laude",
+        "achievementId": "magna-cum-laude"
+    },
+    {
+        "id": "hsc",
+        "degree": "Higher Secondary Certificate (HSC) – Science",
+        "institution": "Agricultural University College",
+        "location": "Mymensingh, Bangladesh",
+        "startDate": "2018",
+        "endDate": "2020",
+        "status": "Completed",
+        "grade": {
+            "label": "GPA",
+            "value": 5,
+            "scale": 5
+        },
+        "distinction": null
+    },
+    {
+        "id": "ssc",
+        "degree": "Secondary School Certificate (SSC) – Science",
+        "institution": "Jahangirpur T. Amin Govt. Pilot High School",
+        "location": "Mymensingh, Bangladesh",
+        "startDate": "2016",
+        "endDate": "2018",
+        "status": "Completed",
+        "grade": {
+            "label": "GPA",
+            "value": 4.94,
+            "scale": 5
+        },
+        "distinction": null
+    }
+]

@@ -1,0 +1,37 @@
+[
+    {
+        "id": "google-scholar",
+        "name": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=jb-afGEAAAAJ&hl=en"
+    },
+    {
+        "id": "researchgate",
+        "name": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Md-Tafhimul-Sadi"
+    },
+    {
+        "id": "orcid",
+        "name": "ORCID",
+        "url": "https://orcid.org/0009-0000-6598-9890"
+    },
+    {
+        "id": "amirl",
+        "name": "AMIR Lab",
+        "url": "https://www.amirl.org/peopleDetailsView/MD-TAFHIMUL-HAQUE-SADI/"
+    },
+    {
+        "id": "github",
+        "name": "GitHub",
+        "url": "https://github.com/TafhimulHaqueSadi"
+    },
+    {
+        "id": "linkedin",
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/tafhimulhaque/"
+    },
+    {
+        "id": "email",
+        "name": "Email",
+        "url": "mailto:tafhee01w@gmail.com"
+    }
+]

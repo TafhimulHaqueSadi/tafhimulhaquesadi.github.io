@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bud-polypnet",
+    "title": "BUD-PolypNet: A Metrology-Aware GAN-Augmented U-Net Framework for Boundary and Uncertainty-Guided Polyp Segmentation",
+    "authors": "M. T. H. Sadi, D. Sarker, S. A. Hamim, M. F. Mridha, M. M. Kabir, and M. J. Hossen",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "Under review",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": "IEEE Transactions on Instrumentation and Measurement"
+  },
+  {
+    "id": "bgta-net",
+    "title": "BGTA-Net: A Boundary Guided Token Attention Network for Microscopy Nuclei Segmentation",
+    "authors": "M. T. H. Sadi, A. A. Hasib, D. R. Dip, and M. S. Kaiser",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "Submitted",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": "Array (Elsevier)"
+  },
+  {
+    "id": "secure-federated-learning",
+    "title": "Secure Federated Learning: Enhancing Adversarial Robustness via Blockchain Coordination and Gradient Purification",
+    "authors": "M. T. H. Sadi, D. Sarker, M. R. Islam, M. Z. Hasan, and D. Karmaker",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "Submitted",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": "Cluster Computing (Springer Nature)"
+  },
+  {
+    "id": "burstformer",
+    "title": "BurstFormer: A Burst-Aware Spectral-Temporal Transformer for Unified Microburst and Data Exfiltration Detection",
+    "authors": "M. T. H. Sadi, M. R. Islam, T. K. Sarker, and M. S. Kaiser",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "Submitted",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": "IEEE Open Journal of the Communications Society"
+  },
+  {
+    "id": "sustainable-supply-chains",
+    "title": "Intelligent and Sustainable Supply Chains: A Systematic Review of AI Applications, Challenges, and Directions",
+    "authors": "T. Alam, M. T. H. Sadi, S. A. Hamim, M. R. Islam, and M. F. Mridha",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "Under review",
+    "firstAuthor": false,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": "Social Sciences & Humanities Open (Elsevier)"
+  },
+  {
+    "id": "graphtrustrl",
+    "title": "GraphTrustRL: A Multidimensional Dynamic Trust Learning Framework for Resilient Communication in Cloud-Based Digital Twins",
+    "authors": "M. T. H. Sadi, M. M. Hasan",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "In preparation",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": null
+  },
+  {
+    "id": "g-vecnet",
+    "title": "G-VecNet: A Boundary-Guided Graph Vessel Correction Network for Retinal Vessel Segmentation",
+    "authors": "M. T. H. Sadi, S. A. Hamim, M. H. R. Chayon, M. F. Mridha, and M. J. Hossen",
+    "authorListComplete": true,
+    "year": 2026,
+    "status": "In preparation",
+    "firstAuthor": true,
+    "category": "Ongoing",
+    "publicVisible": true,
+    "requiresPublicationApproval": false,
+    "venue": null
+  }
+]

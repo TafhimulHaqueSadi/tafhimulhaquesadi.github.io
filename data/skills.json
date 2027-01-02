@@ -1,0 +1,70 @@
+[
+    {
+        "category": "Programming Languages",
+        "items": [
+            "Python",
+            "C++",
+            "C#",
+            "Java",
+            "SQL",
+            "R"
+        ]
+    },
+    {
+        "category": "Core Computer Science",
+        "items": [
+            "Object-Oriented Programming",
+            "Data Structures & Algorithms",
+            "Database Management Systems",
+            "Computer Networks",
+            "Numerical Methods"
+        ]
+    },
+    {
+        "category": "AI & Research Expertise",
+        "items": [
+            "Machine Learning",
+            "Deep Learning",
+            "Generative AI",
+            "Transformers",
+            "Graph Neural Networks",
+            "Federated Learning",
+            "Computer Vision",
+            "Natural Language Processing",
+            "Biomedical Informatics",
+            "Cybersecurity"
+        ]
+    },
+    {
+        "category": "Frameworks & Tools",
+        "items": [
+            "PyTorch",
+            "TensorFlow",
+            "Keras",
+            "Scikit-learn",
+            "OpenCV",
+            "YOLO",
+            "Pandas",
+            "NumPy",
+            "Matplotlib",
+            "Seaborn",
+            "Jupyter Notebook",
+            "Git",
+            "GitHub",
+            "LaTeX"
+        ]
+    },
+    {
+        "category": "Research & Analytical Skills",
+        "items": [
+            "Research Methodology",
+            "Experimental Design",
+            "Statistical Modeling",
+            "Model Evaluation",
+            "Comparative Benchmarking",
+            "Ablation Studies",
+            "Data Visualization",
+            "Scientific Writing"
+        ]
+    }
+]

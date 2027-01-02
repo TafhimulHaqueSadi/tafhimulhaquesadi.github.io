@@ -1,0 +1,184 @@
+/* Phase 5.7 | Mineral & Terracotta
+   Motion and interaction layer. Load after components.css.
+   All academic content is visible by default; JavaScript is optional.
+*/
+
+/* 01. Shared, property-specific transitions */
+.site-header {
+    transition: var(--transition-background), var(--transition-shadow);
+}
+.nav-link, .site-brand, .social-link, .text-link,
+.publication-entry .publication-title a, .site-footer a {
+    transition: var(--transition-colour);
+}
+.icon-button, .theme-toggle, .menu-toggle, .filter-button {
+    transition: var(--transition-background), var(--transition-colour),
+        var(--transition-border);
+}
+.field :where(input, select, textarea), .filter-input {
+    transition: var(--transition-background), var(--transition-colour),
+        var(--transition-border);
+}
+.button {
+    transition: var(--transition-background), var(--transition-colour),
+        var(--transition-border), var(--transition-shadow);
+}
+.figure-frame, .publication-thumbnail, .certificate-preview {
+    transition: var(--transition-border), var(--transition-shadow);
+}
+
+/* 02. Pointer feedback: no layout shifts or image transformations. */
+@media (hover: hover) and (pointer: fine) {
+    .button:not(:disabled):not([aria-disabled="true"]):hover {
+        box-shadow: var(--shadow-xs);
+    }
+    .figure-expand:hover .figure-frame,
+    .figure-frame:has(.figure-expand:hover),
+    .publication-thumbnail:has(a:hover) {
+        box-shadow: var(--shadow-sm);
+    }
+    .social-link .icon--arrow, .text-link .icon--arrow {
+        transition: var(--transition-transform);
+    }
+    .social-link:hover .icon--arrow,
+    .text-link:hover .icon--arrow {
+        transform: translate(2px, -2px);
+    }
+}
+/* Override inherited hover motion on touch-only devices. */
+@media (hover: none), (pointer: coarse) {
+    .button:hover:not(:disabled):not([aria-disabled="true"]) .icon--arrow {
+        transform: none;
+    }
+}
+
+/* 03. Opt-in entrance effects. Never hide content awaiting JS. */
+@keyframes ths-enter {
+    from { opacity: .65; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+}
+@keyframes ths-fade {
+    from { opacity: .65; }
+    to { opacity: 1; }
+}
+/* Add is-entering briefly to non-sticky text/UI wrappers only. */
+.motion-reveal.is-entering {
+    animation: ths-enter var(--duration-reveal) var(--ease-enter) both;
+}
+.motion-fade.is-entering {
+    animation: ths-fade var(--duration-medium) var(--ease-standard) both;
+}
+/* Keyboard navigation must never wait for an entrance effect. */
+:is(.motion-reveal, .motion-fade):focus-within {
+    animation: none;
+    opacity: 1;
+    transform: none;
+}
+
+/* 04. Mobile menu: animate appearance only, not layout height. */
+@media (max-width: 1100px) {
+    .site-nav.is-open {
+        animation: ths-fade var(--duration-fast) var(--ease-enter) both;
+    }
+    .site-nav.is-open:focus-within { animation: none; }
+}
+
+/* 05. Native figure/PDF dialog. Do not animate the original image. */
+.viewer-dialog[open] {
+    animation: ths-fade var(--duration-fast) var(--ease-enter) both;
+}
+@keyframes ths-backdrop {
+    from { background-color: transparent; }
+    to { background-color: var(--color-overlay); }
+}
+.viewer-dialog[open]::backdrop {
+    animation: ths-backdrop var(--duration-normal) var(--ease-standard) both;
+}
+
+/* 06. Citation copy feedback (JS adds .is-visible after success). */
+.copy-feedback.is-visible {
+    animation: ths-fade var(--duration-fast) var(--ease-enter) both;
+}
+/* No animated count-up: academic numbers remain exact and static. */
+
+/* 07. Theme changes: opt-in only after initial theme is applied.
+   JS adds .is-theme-changing to <html>, then removes it after
+   --duration-theme. Do not transition original asset pixels. */
+html.is-theme-changing body,
+html.is-theme-changing :is(.surface, .stat-strip, .education-score,
+    .news-date, .status, .site-footer, .profile-portrait) {
+    transition: background-color var(--duration-theme) var(--ease-standard),
+        color var(--duration-theme) var(--ease-standard),
+        border-color var(--duration-theme) var(--ease-standard);
+}
+html.is-theme-changing :is(h1,h2,h3,h4,h5,h6,.profile-name,
+    .profile-role,.stat-value,.metadata,.text-muted,.eyebrow,.section-label) {
+    transition: color var(--duration-theme) var(--ease-standard);
+}
+
+/* 08. Optional banner geometry. Static by default.
+   Apply .banner-orbit to a decorative ring (not the banner or portrait).
+   For SVG, use a full ellipse with a shared centre or a dedicated group.
+   data-motion="on" enables continuous motion only after visitor opt-in.
+   The future motion toggle must remain keyboard accessible. */
+@keyframes ths-orbit {
+    from { rotate: 0deg; }
+    to { rotate: 360deg; }
+}
+.banner-orbit {
+    transform-origin: center;
+    transform-box: fill-box;
+    pointer-events: none;
+}
+html[data-motion="on"] .banner-orbit {
+    animation: ths-orbit var(--duration-orbit) linear infinite;
+}
+html[data-motion="on"] .banner-orbit--reverse {
+    animation-direction: reverse;
+}
+html[data-motion="on"] .banner-orbit.is-paused,
+html[data-motion="on"] .banner-orbit--reverse.is-paused {
+    animation-play-state: paused;
+}
+/* Sparse decorative dots stay static; no flickering or random motion. */
+.banner-dot { pointer-events: none; }
+
+/* 09. Reduced motion and explicit user motion preference. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+    .button:hover:not(:disabled):not([aria-disabled="true"]) .icon--arrow,
+    .social-link:hover .icon--arrow, .text-link:hover .icon--arrow,
+    .motion-reveal, .motion-fade {
+        transform: none !important;
+    }
+    .motion-reveal, .motion-fade { opacity: 1 !important; }
+}
+html[data-motion="off"] *,
+html[data-motion="off"] *::before,
+html[data-motion="off"] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+html[data-motion="off"] .button:hover:not(:disabled):not([aria-disabled="true"]) .icon--arrow,
+html[data-motion="off"] .social-link:hover .icon--arrow,
+html[data-motion="off"] .text-link:hover .icon--arrow,
+html[data-motion="off"] .motion-reveal,
+html[data-motion="off"] .motion-fade {
+    transform: none !important;
+}
+html[data-motion="off"] :is(.motion-reveal,.motion-fade) { opacity: 1 !important; }
+
+/* 10. Print: remove transient effects. */
+@media print {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+    .motion-reveal, .motion-fade { opacity: 1 !important; transform: none !important; }
+    .banner-orbit, .banner-dot { display: none !important; }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="460" viewBox="0 0 1920 460" preserveAspectRatio="xMidYMid slice">
+  <title>Original Mineral and Terracotta abstract computational banner</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#183D38"/><stop offset="1" stop-color="#284D4A"/></linearGradient>
+    <linearGradient id="sage" x2=".7" y2="1"><stop stop-color="#648F83"/><stop offset="1" stop-color="#466F63"/></linearGradient>
+    <linearGradient id="clay" x2="1" y2=".7"><stop stop-color="#B16A51"/><stop offset="1" stop-color="#884C38"/></linearGradient>
+  </defs>
+  <rect width="1920" height="460" fill="url(#base)"/>
+  <path d="M0 0H325C405 140 168 305 350 460H0Z" fill="url(#clay)"/>
+  <path d="M185 0H470C343 167 518 304 420 460H295C372 285 146 150 185 0Z" fill="#D5B481" opacity=".88"/>
+  <path d="M450 0H665C560 167 732 305 655 460H420C518 304 343 167 470 0Z" fill="#648F83" opacity=".50"/>
+  <path d="M1450 0H1710C1630 165 1850 290 1700 460H1430C1560 290 1360 145 1450 0Z" fill="url(#sage)"/>
+  <path d="M1810 0H1920V460H1700C1850 290 1630 165 1710 0Z" fill="#A45E43" opacity=".85"/>
+  <path d="M1735 0H1770C1690 168 1895 295 1755 460H1700C1850 290 1630 165 1710 0Z" fill="#D5B481" opacity=".72"/>
+  <g fill="none" stroke-width="1.4">
+    <ellipse cx="1580" cy="223" rx="215" ry="105" transform="rotate(-28 1580 223)" stroke="#E8D6B8" opacity=".64"/>
+    <ellipse cx="1580" cy="223" rx="113" ry="190" transform="rotate(29 1580 223)" stroke="#E9EEE5" opacity=".47"/>
+  </g>
+  <g fill="#D5B481"><circle cx="1390" cy="312" r="4"/><circle cx="1770" cy="133" r="3.5"/><circle cx="1612" cy="84" r="2"/><circle cx="1530" cy="340" r="2.5"/><circle cx="1300" cy="105" r="2"/><circle cx="680" cy="335" r="2"/></g>
+  <g fill="#E9EEE5" opacity=".7"><circle cx="1504" cy="180" r="2"/><circle cx="1658" cy="240" r="2.3"/><circle cx="1720" cy="300" r="2"/><circle cx="1378" cy="199" r="1.7"/></g>
+  <g fill="none" stroke="#D5B481" stroke-width=".8" opacity=".32">
+    <circle cx="1580" cy="223" r="142" stroke-dasharray="2 12"/>
+    <circle cx="1580" cy="223" r="167" stroke-dasharray="54 18 2 18"/>
+    <path d="M1460 78h-45v45 M1700 367h45v-45 M1510 160l70 63 78 17 M1580 223l32-139 M1580 223l-50 117"/>
+  </g>
+  <g fill="#E9EEE5" opacity=".65"><circle cx="1580" cy="223" r="4"/><circle cx="1510" cy="160" r="2"/></g>
+  <g fill="none" stroke="#E9EEE5" stroke-width=".75" opacity=".22">
+    <path d="M35 55H175V78H270 M35 70H145V93H240 M35 85H115V108H210"/>
+    <path d="M580 365h100l35-35h95 M580 380h115l35-35h80"/>
+    <path d="M1850 45h-55l-25 25h-35 M1850 58h-49l-25 25h-35"/>
+  </g>
+</svg>

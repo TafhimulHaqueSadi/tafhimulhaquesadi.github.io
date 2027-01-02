@@ -1,0 +1,72 @@
+{
+  "interests": [
+    "Biomedical Imaging",
+    "Bioinformatics",
+    "Security with AI",
+    "Computer Vision",
+    "Agriculture"
+  ],
+  "showcases": [
+    {
+      "id": "litemicroformer",
+      "publicationId": "litemicroformer",
+      "detailPage": "research/litemicroformer/",
+      "figures": [
+        {
+          "id": "litemicroformer-workflow",
+          "title": "Research workflow",
+          "image": "assets/images/research/litemicroformer/workflow.webp"
+        },
+        {
+          "id": "litemicroformer-architecture",
+          "title": "LiteMicroFormer architecture",
+          "image": "assets/images/research/litemicroformer/architecture.webp"
+        },
+        {
+          "id": "litemicroformer-agacus",
+          "title": "AGACUS adaptive undersampling mechanism",
+          "image": "assets/images/research/litemicroformer/agacus.webp"
+        }
+      ],
+      "pdf": "assets/documents/publications/journals/litemicroformer.pdf",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "bio-mutclassnet",
+      "publicationId": "bio-mutclassnet",
+      "detailPage": "research/bio-mutclassnet/",
+      "figures": [
+        {
+          "id": "bio-mutclassnet-preprocessing",
+          "title": "Input preparation and BioBERT tokenization",
+          "image": "assets/images/research/bio-mutclassnet/preprocessing.webp"
+        },
+        {
+          "id": "bio-mutclassnet-architecture",
+          "title": "Bio-MutClassNet hybrid architecture",
+          "image": "assets/images/research/bio-mutclassnet/architecture.webp"
+        },
+        {
+          "id": "bio-mutclassnet-attention-fusion",
+          "title": "Adaptive attention fusion",
+          "image": "assets/images/research/bio-mutclassnet/attention-fusion.webp"
+        }
+      ],
+      "pdf": "assets/documents/publications/journals/bio-mutclassnet.pdf",
+      "license": "CC BY-NC-ND 4.0"
+    },
+    {
+      "id": "secure-federated-learning",
+      "detailPage": "research/secure-federated-learning/",
+      "type": "Undergraduate thesis",
+      "figures": [
+        {
+          "id": "thesis-model",
+          "title": "Secure Federated Learning architecture",
+          "image": "assets/images/thesis/model.webp"
+        }
+      ],
+      "repository": "https://github.com/dipsarker50/Secure-Federated-Learning"
+    }
+  ]
+}

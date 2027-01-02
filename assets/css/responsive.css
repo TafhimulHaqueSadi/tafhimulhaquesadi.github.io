@@ -1,0 +1,157 @@
+/* Phase 5.8 | Mineral & Terracotta | Responsive refinements
+   Load after animations.css and before pages/home.css.
+   Existing theme and dimension tokens remain the source of truth. */
+
+/* Intrinsic sizing: prevent long academic text from widening the page. */
+:where(.academic-main, .profile-sidebar, .header-inner, .site-brand,
+       .publication-entry, .research-entry, .education-entry,
+       .achievement-feature, .news-item, .project-card, .footer-grid) > * {
+    min-inline-size: 0;
+}
+:where(.publication-title, .publication-authors, .publication-venue,
+       .profile-details, .social-link, .footer-links, .metadata,
+       .copy-feedback, .academic-main, .brand-name) {
+    overflow-wrap: anywhere;
+}
+:where(.figure-frame, .publication-thumbnail, .research-figure,
+       .certificate-preview, .viewer-dialog, .field, .filter-bar) {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+}
+.table-scroll { overscroll-behavior-inline: contain; }
+.table-scroll > .data-table { min-inline-size: max-content; }
+.table-scroll > .data-table :where(th,td) { max-inline-size: 32ch; }
+.viewer-dialog { max-inline-size: calc(100% - 2 * var(--space-3)); }
+.viewer-dialog img { max-inline-size: 100%; }
+
+/* Compact desktops: retain the existing 1100px navigation breakpoint. */
+@media screen and (min-width: 1101px) and (max-width: 1320px) {
+    .header-inner { gap: var(--space-3); }
+    .brand-name { font-size: var(--text-xl); }
+    .site-nav, .nav-list { gap: var(--space-3); }
+    .nav-link { font-size: var(--text-sm); }
+    .header-actions { flex-shrink: 0; }
+}
+
+/* Tablet and compact navigation. The no-JS fallback stays visible. */
+@media screen and (max-width: 1100px) {
+    .header-inner { column-gap: var(--space-2); }
+    .site-brand { flex: 1 1 0; }
+    .header-actions { flex: 0 0 auto; }
+    .site-nav { min-inline-size: 0; }
+    .nav-link { white-space: normal; padding-inline-end: var(--space-8); }
+    .site-header:has(.site-nav.is-open) {
+        max-block-size: 100vh;
+        max-block-size: 100dvh;
+        overscroll-behavior-y: contain;
+    }
+    html:not(.js) .site-header { position: static; }
+    html:not(.js) { scroll-padding-block-start: 0; }
+}
+
+/* Tablets: keep the two-column academic shell, simplify narrow entries. */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .academic-layout { gap: var(--content-gap); }
+    .academic-main { padding-block-start: var(--space-6); }
+    .academic-main :is(.publication-entry, .research-entry) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+    .academic-main .publication-thumbnail { max-inline-size: 320px; }
+    .academic-main .grid--2 { grid-template-columns: minmax(0, 1fr); }
+    .academic-main .achievement-feature { grid-template-columns: minmax(0, 1fr); }
+    .education-entry { grid-template-columns: minmax(0, 80px) minmax(0, 1fr); gap: var(--space-3); }
+    .education-score .stat-value { font-size: var(--text-2xl); }
+    .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .footer-grid > :first-child { grid-column: 1 / -1; }
+}
+
+/* Mobile: profile first, full-width academic content second. */
+@media screen and (max-width: 767px) {
+    .header-inner { padding-block: var(--space-2); }
+    .brand-name { font-size: clamp(1rem, 3.8vw, 1.25rem); }
+    .academic-layout { grid-template-columns: minmax(0, 1fr); }
+    .academic-main { padding-block-start: var(--space-3); }
+    .profile-sidebar { max-block-size: none; overflow: visible; }
+    .profile-sidebar--overlap { margin-block-start: calc(-1 * var(--portrait-overlap)); }
+    .profile-portrait { margin-inline: auto; }
+    .profile-details { text-align: center; }
+    .social-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-1) var(--space-3); }
+    .social-link { gap: var(--space-2); font-size: var(--text-sm); }
+    .social-link .icon { inline-size: var(--icon-sm); block-size: var(--icon-sm); }
+    .section-heading { align-items: flex-start; gap: var(--space-2); }
+    .surface, .stat-strip { padding: var(--space-4); }
+    .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+    .stat-value { font-size: clamp(1.5rem, 7vw, 2rem); }
+    .interest-list { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+    .publication-list, .research-list { gap: var(--space-6); }
+    .publication-entry, .research-entry, .achievement-feature { gap: var(--space-4); }
+    .publication-thumbnail { inline-size: 100%; max-inline-size: 320px; }
+    .publication-actions { gap: var(--space-2); }
+    .news-item { grid-template-columns: 64px minmax(0, 1fr); gap: var(--space-3); }
+    .news-date { font-size: var(--text-xs); }
+    .filter-bar { align-items: stretch; }
+    .filter-bar .field, .filter-input { flex: 1 1 100%; }
+    .field :is(input,select,textarea), .filter-input { font-size: max(16px, 1rem); }
+    .data-table :where(th,td) { padding: var(--space-2); }
+    .viewer-dialog { padding: var(--space-3); max-block-size: 90vh; max-block-size: 90dvh; }
+    .viewer-dialog img { max-block-size: 70vh; max-block-size: 70dvh; }
+    .document-preview { block-size: 65vh; block-size: 65dvh; min-block-size: 240px; }
+    .site-footer { padding-block: var(--space-8); }
+    .footer-grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+    .footer-bottom { margin-block-start: var(--space-5); }
+}
+
+/* Narrow phones: allow content to wrap, never shrink the body font. */
+@media screen and (max-width: 380px) {
+    .header-inner { gap: var(--space-1); }
+    .header-actions { gap: 0; }
+    .social-list { grid-template-columns: minmax(0, 1fr); }
+    .education-entry { grid-template-columns: minmax(0, 1fr); }
+    .education-score { justify-self: start; min-inline-size: 80px; }
+    .stat-strip { gap: var(--space-3); padding: var(--space-3); }
+    .publication-actions .button { max-inline-size: 100%; }
+    .news-item { grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-2); }
+    .viewer-toolbar { gap: var(--space-2); }
+}
+
+/* Short screens (including landscape phones): avoid trapped sticky panels. */
+@media screen and (max-height: 600px) {
+    .profile-sidebar:not(.profile-sidebar--overlap) {
+        position: static;
+        max-block-size: none;
+        overflow: visible;
+    }
+    .site-header { position: relative; }
+    html { scroll-padding-block-start: var(--space-4); }
+}
+
+/* Touch inputs: adequate targets, no dependence on hover. */
+@media (any-pointer: coarse) {
+    .button--small, .filter-button, .social-link, .nav-link,
+    .icon-button, .menu-toggle, .theme-toggle {
+        min-block-size: var(--touch-target);
+    }
+    .footer-links a { min-block-size: var(--touch-target); display: inline-flex; align-items: center; }
+}
+
+/* Print: never impose viewport heights or scrolling containers on paper. */
+@media print {
+    .table-scroll { overflow: visible; }
+    .table-scroll > .data-table { min-inline-size: 0; }
+    .table-scroll > .data-table :where(th,td) { max-inline-size: none; overflow-wrap: anywhere; }
+    .profile-sidebar, .profile-sidebar--overlap { position: static; margin-block-start: 0; max-block-size: none; overflow: visible; }
+    .academic-main { padding-block: 0; }
+    .viewer-dialog, .document-preview { display: none !important; }
+}
+
+/* Phase 5.6 | Keep the full nine-link desktop navigation on one row. */
+@media screen and (min-width: 1101px) {
+    .header-inner { gap: var(--space-3); }
+    .site-brand { flex: 1 1 auto; }
+    .brand-name { font-size: clamp(1.05rem, 1.65vw, 1.5rem); overflow-wrap: normal; }
+    .site-nav { flex: 0 0 auto; }
+    .nav-list { flex-wrap: nowrap; gap: clamp(8px, 1vw, 16px); }
+    .nav-link { font-size: var(--text-sm); }
+    .header-actions { flex: 0 0 auto; }
+}

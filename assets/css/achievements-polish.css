@@ -1,0 +1,28 @@
+/* Scope to Achievements: the old .ach-fixed figure rule removed the portrait margin. */
+.achievements-page .r1-layout .profile-sidebar figure.profile-portrait { margin-block:0 28px; }
+.achievements-page .r1-layout .profile-sidebar .profile-details { margin-block-start:0; position:relative; }
+@media(max-width:767px){.achievements-page .r1-layout .profile-sidebar figure.profile-portrait{margin-block:0 10px}.achievements-page .r1-layout .profile-sidebar [data-profile-content]{row-gap:18px}}
+/* Same R6 split resource control, with independent icon chamber and copper accent. */
+.achievements-page .academic-main a.ach-r8-action{--ach-bg:#20483e;--ach-fg:#fffdf4;--ach-edge:#20483e;--ach-chamber:#325f51;position:relative;isolation:isolate;display:inline-flex!important;align-items:center;gap:9px;max-width:100%;min-width:0;min-height:46px;padding:8px 10px 8px 13px!important;border:1px solid var(--ach-edge)!important;border-radius:3px 13px 3px 3px!important;background:var(--ach-bg)!important;color:var(--ach-fg)!important;box-shadow:0 2px 0 #112f291f,inset 0 1px 0 #ffffff20;font:600 .92rem/1.35 var(--font-body,system-ui);text-decoration:none!important;overflow:hidden;white-space:normal;overflow-wrap:anywhere;transition:transform .28s var(--ip-ease,ease),box-shadow .28s,border-color .28s;vertical-align:middle}
+.achievements-page .academic-main a.ach-r8-action::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(112deg,transparent 20%,#ffffff28 45%,transparent 68%);transform:translateX(-120%);transition:transform .65s var(--ip-ease,ease);pointer-events:none;opacity:1;animation:none}
+.achievements-page .academic-main a.ach-r8-action::after{content:'';position:absolute;inset:auto auto 5px 5px;width:12px;height:1px;background:var(--ip-gold,#d5b481);opacity:1;pointer-events:none}
+.achievements-page .academic-main a.ach-r8-action:is(:hover,:focus-visible){transform:translateY(-2px);border-color:var(--ip-copper,#a45e43)!important;box-shadow:0 5px 0 #648f8333,0 8px 16px #183d3817}
+.achievements-page .academic-main a.ach-r8-action:is(:hover,:focus-visible)::before{transform:translateX(110%)}
+.achievements-page .academic-main a.ach-r8-action:active{transform:translateY(1px);box-shadow:none}
+.achievements-page .academic-main a.ach-r8-action:focus-visible,.achievements-page .ach-index a:focus-visible{outline:2px solid var(--ip-copper,#a45e43);outline-offset:3px}
+.achievements-page .academic-main a.ach-r8-action.ach-download{--ach-bg:var(--ip-paper,#f8f7f2);--ach-fg:var(--ip-ink,#183d38);--ach-edge:var(--ip-line,#b9c8bc);--ach-chamber:var(--ip-panel,#edf1e9)}
+.achievements-page .academic-main a.ach-r8-action[href*='doi.org']{--ach-bg:#814b36;--ach-edge:#814b36;--ach-chamber:#a05c41}
+[data-theme=dark] .achievements-page .academic-main a.ach-r8-action:not(.ach-download):not([href*='doi.org']){--ach-bg:#31584a;--ach-edge:#6b9781;--ach-chamber:#426b59}
+.ach-r8-icon{display:inline-grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:2px 7px 2px 2px;background:var(--ach-chamber);color:var(--ach-fg);transition:transform .3s var(--ip-ease,ease)}
+.ach-r8-icon svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ach-r8-action:hover .ach-r8-icon{transform:translate(2px,-2px)}.ach-download:hover .ach-r8-icon{transform:translateY(2px)}
+.achievements-page .ach-actions{gap:10px;align-items:center;flex-wrap:wrap}
+.achievements-page .academic-main .ach-index{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 18px;counter-reset:achievement}
+.achievements-page .academic-main .ach-index a{counter-increment:achievement;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:7px 11px;border:1px solid var(--ip-line,#b9c8bc);border-radius:2px 9px 2px 2px;background:var(--ip-paper,#f8f7f2);color:var(--ip-ink,#183d38);font-size:.85rem;font-weight:600;text-decoration:none!important;transition:transform .25s,background .25s,border-color .25s}
+.achievements-page .academic-main .ach-index a::before{content:counter(achievement,decimal-leading-zero);font:500 .7rem var(--font-mono,monospace);color:var(--ip-copper,#a45e43)}
+.achievements-page .academic-main .ach-index a::after{display:none}
+.achievements-page .academic-main .ach-index a:hover{background:var(--ip-panel,#edf1e9);border-color:var(--ip-active,#346456);transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.achievements-page .academic-main :is(.ach-r8-action,.ach-index a,.ach-r8-icon),.achievements-page .academic-main .ach-r8-action::before{transition:none!important;animation:none!important;transform:none!important}}
+
+/* R9: allow full-width award text when supporting evidence is withheld. */
+.ach-record-grid:not(:has(.ach-certificate)){grid-template-columns:minmax(0,1fr)}

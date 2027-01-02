@@ -1,0 +1,32 @@
+/* Phase 8.2: Experience page; scoped to this page only. */
+.experience-page .exp-hero{background:var(--color-surface-warm);border-block-end:1px solid var(--color-border);overflow:hidden}
+.experience-page .exp-hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:var(--space-8);padding-block:var(--space-14)}
+.experience-page .exp-kicker,.experience-page .exp-index,.experience-page .exp-section-heading>span{font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:var(--tracking-label);color:var(--color-accent);text-transform:uppercase}
+.experience-page .exp-kicker{border-inline-start:3px solid var(--brand-terracotta);padding-inline-start:var(--space-3);margin:0 0 var(--space-3)}
+.experience-page h1{font-size:var(--text-page-title);margin:0 0 var(--space-3)}
+.experience-page .exp-intro{max-width:65ch;font-size:var(--text-lg);color:var(--color-text-secondary);margin:0}
+.experience-page .exp-art{width:100%;color:var(--color-accent)}
+.experience-page .exp-content{max-width:1120px;padding-block:var(--space-12) var(--space-16)}
+.experience-page .exp-section-heading{display:flex;align-items:baseline;gap:var(--space-3);border-block-end:1px solid var(--color-border);padding-block-end:var(--space-4)}
+.experience-page .exp-section-heading h2{margin:0;font-size:var(--text-section-title)}
+.experience-page .exp-timeline{list-style:none;margin:0;padding:0}
+.experience-page .exp-entry{display:grid;grid-template-columns:180px minmax(0,1fr);gap:var(--space-6)}
+.experience-page .exp-period{display:flex;flex-direction:column;gap:var(--space-2);padding-block:var(--space-8);font-family:var(--font-mono);font-size:var(--text-sm);color:var(--color-text-secondary)}
+.experience-page .exp-record{position:relative;border-inline-start:1px solid var(--color-timeline);border-block-end:1px solid var(--color-border);padding:var(--space-8) 0 var(--space-8) var(--space-8);min-width:0;overflow-wrap:anywhere}
+.experience-page .exp-record::before{content:'';position:absolute;inset-inline-start:-6px;top:37px;width:11px;height:11px;transform:rotate(45deg);background:var(--color-timeline-node);border:2px solid var(--color-bg)}
+.experience-page .exp-current .exp-record::before{background:var(--brand-terracotta);box-shadow:0 0 0 1px var(--color-accent)}
+.experience-page .exp-status{display:inline-block;margin:0 0 var(--space-3);padding:3px 9px;background:var(--color-published-bg);color:var(--color-published);font-size:var(--text-xs);font-weight:var(--weight-semibold);border-radius:var(--radius-sm)}
+.experience-page .exp-current .exp-status{background:var(--color-ongoing-bg);color:var(--color-ongoing)}
+.experience-page .exp-record h3{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0 0 var(--space-2)}
+.experience-page .exp-organization{font-weight:var(--weight-semibold);margin:0 0 var(--space-1)}
+.experience-page .exp-location{color:var(--color-text-secondary);font-size:var(--text-sm);margin:0 0 var(--space-5)}
+.experience-page .exp-record h4{font-family:var(--font-body);font-size:var(--text-sm);font-weight:var(--weight-semibold);margin:0 0 var(--space-3);color:var(--color-accent)}
+.experience-page .exp-responsibilities{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-3);max-width:76ch}
+.experience-page .exp-responsibilities li{position:relative;padding-inline-start:var(--space-5);line-height:var(--leading-body)}
+.experience-page .exp-responsibilities li::before{content:'';position:absolute;inset-inline-start:2px;top:.65em;width:7px;height:7px;transform:rotate(45deg);background:var(--brand-mineral)}
+.experience-page .exp-current .exp-responsibilities li::before{background:var(--brand-terracotta)}
+.experience-page .exp-next{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--space-4);margin-block-start:var(--space-8)}
+.experience-page .exp-next a{display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px}
+@media(max-width:900px){.experience-page .exp-entry{grid-template-columns:140px minmax(0,1fr);gap:var(--space-4)}.experience-page .exp-record{padding-inline-start:var(--space-5)}}
+@media(max-width:650px){.experience-page .exp-hero-inner{grid-template-columns:minmax(0,1fr);padding-block:var(--space-8)}.experience-page .exp-art{display:none}.experience-page .exp-content{padding-block:var(--space-8)}.experience-page .exp-entry{display:block;padding-inline-start:var(--space-4);border-inline-start:1px solid var(--color-timeline)}.experience-page .exp-period{padding-block:var(--space-5) 0;flex-direction:row;flex-wrap:wrap}.experience-page .exp-record{border-inline-start:0;padding:var(--space-4) 0 var(--space-6)}.experience-page .exp-record::before{inset-inline-start:calc(-1 * var(--space-4) - 6px);top:20px}}
+@media print{.experience-page .exp-art,.experience-page .exp-next{display:none}.experience-page .exp-hero-inner,.experience-page .exp-content{padding-block:12pt}.experience-page .exp-entry{break-inside:avoid}}

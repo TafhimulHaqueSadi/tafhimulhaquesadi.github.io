@@ -1,0 +1,74 @@
+[
+    {
+        "id": "best-paper-award",
+        "title": "Best Paper Award, 7th ABC Challenge International Conference",
+        "institution": "ABC International Conference, IEEE UAE Section, Stevens Institute of Technology",
+        "date": "2025-04",
+        "category": "Research award",
+        "description": "Recognized for research on facial behavior-based depression detection using Bi-LSTM.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "best-thesis-poster",
+        "title": "Best Thesis Poster Award in Security AI Category",
+        "institution": "American International University-Bangladesh",
+        "date": "2025-12-04",
+        "category": "Research award",
+        "description": "Recognized for undergraduate thesis research and poster presentation in the Security AI category.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "umygrace-presenter",
+        "title": "Presenter, 5th UMYGrace International Graduate Conference",
+        "institution": "Universitas Muhammadiyah Yogyakarta, Indonesia",
+        "date": "2024-08-22",
+        "category": "Conference presentation",
+        "description": "Presented research at the 5th UMYGrace International Graduate Conference.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "deans-list",
+        "title": "Dean’s List Award",
+        "institution": "American International University-Bangladesh",
+        "date": "2023-07-26",
+        "category": "Academic award",
+        "description": "Recognized for a GPA of 3.95 during Fall 2022–2023.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "cisco-it-essentials",
+        "title": "IT Essentials: PC Hardware and Software Certification",
+        "institution": "Cisco Networking Academy",
+        "date": "2022-04-21",
+        "category": "Certification",
+        "description": "Completed IT Essentials: PC Hardware and Software through Cisco Networking Academy.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "magna-cum-laude",
+        "title": "Magna Cum Laude",
+        "institution": "American International University-Bangladesh",
+        "date": null,
+        "category": "Academic distinction",
+        "description": "BSc in Computer Science and Engineering, CGPA 3.80/4.00.",
+        "publicVisible": true,
+        "requiresPrivacyReview": true,
+        "photos": [
+            {
+                "image": "assets/images/achievements/magna-cum-laude/award.webp",
+                "caption": "Academic distinction medal",
+                "requiresPrivacyReview": false
+            },
+            {
+                "image": "assets/images/achievements/magna-cum-laude/covo_gift.webp",
+                "caption": "Convocation memorabilia",
+                "requiresPrivacyReview": false
+            }
+        ]
+    }
+]

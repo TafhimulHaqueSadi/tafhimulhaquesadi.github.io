@@ -1,0 +1,37 @@
+{
+  "id": "tafhimul-haque-sadi",
+  "name": "Md Tafhimul Haque Sadi",
+  "publicationName": "M. T. H. Sadi",
+  "professionalTitle": "AI Researcher | Computer Scientist",
+  "currentPosition": "Research Assistant",
+  "affiliation": "Advanced Machine Intelligence Research Lab (AMIR Lab)",
+  "location": "Dhaka, Bangladesh",
+  "email": "tafhee01w@gmail.com",
+  "website": "https://tafhimulhaquesadi.github.io/",
+  "portrait": "assets/images/profile/portrait.webp",
+  "cv": "assets/documents/cv/Tafhimul_Haque_Sadi_CV.pdf",
+  "educationId": "msc-cs",
+  "experienceId": "research-assistant",
+  "objective": "To pursue an academic career in Computer Science, integrating research-driven teaching with scholarly contributions in artificial intelligence, machine learning, and computational intelligence. I aim to develop students' conceptual understanding, analytical reasoning, and practical problem-solving abilities while advancing interdisciplinary research and promoting collaboration between academia and industry.",
+  "languages": [
+    {
+      "name": "Bengali",
+      "proficiency": "Native"
+    },
+    {
+      "name": "English",
+      "proficiency": "Proficient"
+    }
+  ],
+  "cvRequiresPrivacyReview": false,
+  "achievementIds": [
+    "magna-cum-laude",
+    "best-paper-award",
+    "best-thesis-poster"
+  ],
+  "biography": [
+    "I am a Research Assistant at the Advanced Machine Intelligence Research Lab (AMIR Lab) and a final-semester MSc student in Computer Science at American International University-Bangladesh (AIUB), where I currently hold a CGPA of 3.88 out of 4.00. I completed my BSc in Computer Science and Engineering at AIUB in December 2025 with a CGPA of 3.80 out of 4.00 and received the Magna Cum Laude distinction.",
+    "My research interests focus on biomedical imaging, bioinformatics, AI for security, computer vision and agriculture. At AMIR Lab, I develop transformer-based, graph-based and hybrid deep learning architectures, conduct experimental benchmarking and robustness evaluations, prepare scientific manuscripts and mentor undergraduate research interns.",
+    "My published research includes first-author work on LiteMicroFormer for metagenomic disease prediction in the International Journal of Molecular Sciences, as well as collaborative work on genetic mutation classification in the IEEE Open Journal of the Computer Society. I have received a Best Paper Award at the 2025 International Conference on Activity and Behavior Computing and a Best Thesis Poster Award in the Security AI category at AIUB. I aim to pursue an academic career that combines research-driven teaching with rigorous, interdisciplinary research in computer science."
+  ]
+}

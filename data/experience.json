@@ -1,0 +1,29 @@
+[
+    {
+        "id": "research-assistant",
+        "organization": "Advanced Machine Intelligence Research Lab (AMIR Lab)",
+        "organizationUrl": "https://amirl.org/",
+        "location": "Dhaka, Bangladesh",
+        "role": "Research Assistant",
+        "startDate": "2025-09",
+        "endDate": null,
+        "responsibilities": [
+            "Develop transformer-based, graph-based, and hybrid deep learning architectures for biomedical informatics and cybersecurity.",
+            "Conduct experimental benchmarking, ablation studies, robustness evaluations, and scientific manuscript preparation.",
+            "Mentor undergraduate research interns in research methodology, model development, experimental evaluation, and scientific writing."
+        ]
+    },
+    {
+        "id": "research-intern",
+        "organization": "Advanced Machine Intelligence Research Lab (AMIR Lab)",
+        "organizationUrl": "https://amirl.org/",
+        "location": "Dhaka, Bangladesh",
+        "role": "Research Intern",
+        "startDate": "2025-05",
+        "endDate": "2025-09",
+        "responsibilities": [
+            "Conducted literature reviews, dataset preprocessing, and exploratory data analysis for AI-driven research.",
+            "Implemented and evaluated machine learning and deep learning models for classification and segmentation tasks."
+        ]
+    }
+]

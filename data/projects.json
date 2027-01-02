@@ -1,0 +1,83 @@
+[
+    {
+        "id": "student-feedback-sentiment",
+        "title": "LLM-Based Student Feedback Sentiment Analysis for University Teaching Evaluation: A Comparative Study of In-Context Learning and Sentiment Reference Reliability",
+        "date": "2026-12",
+        "tools": [
+            "Python",
+            "PyTorch",
+            "Transformers",
+            "Scikit-learn",
+            "Sentence Transformers"
+        ],
+        "repository": "https://github.com/TafhimulHaqueSadi/CSC5515-G09-NLP-Project",
+        "detailPage": "projects/student-feedback-sentiment/",
+        "description": [
+            "Developed a sentiment classification pipeline using a dataset of over 2 million student feedback records, incorporating data preprocessing, privacy screening, and human annotation.",
+            "Evaluated three conventional classifiers and thirteen LLM configurations using zero-shot and few-shot prompting with random, class-balanced, and similarity-based demonstration selection."
+        ],
+        "course": "CSC5515 Natural Language Processing",
+        "projectType": "MSc course project",
+        "contribution": "Individual research; independent second annotator for 45 comments",
+        "datasetUrl": "https://data.mendeley.com/datasets/b2yhc95rnx/1",
+        "dataset": {
+            "originalRecords": 2007747,
+            "uniqueComments": 379318,
+            "conventionalTraining": 249363,
+            "humanAnnotated": 629,
+            "demonstrationPool": 90,
+            "humanValidation": 89,
+            "humanTest": 450
+        },
+        "models": [
+            "Qwen2.5-7B-Instruct",
+            "Qwen2.5-1.5B-Instruct"
+        ],
+        "fineTuning": false,
+        "configurations": 13,
+        "runs": 27,
+        "testPredictions": 12150,
+        "results": {
+            "baseline": {
+                "accuracy": 81.33,
+                "macroF1": 76.52
+            },
+            "validationSelectedLLM": {
+                "accuracy": 83.93,
+                "macroF1": 79.06,
+                "configuration": "7B random 9-shot"
+            },
+            "exploratoryTestBest": {
+                "accuracy": 85.78,
+                "macroF1": 81.08,
+                "configuration": "1.5B similarity 6-shot"
+            },
+            "adjustedP": 0.6807,
+            "significant": false,
+            "kappa": 0.7531,
+            "referenceAgreement": 70.67
+        },
+        "image": "assets/images/projects/student-feedback-sentiment/method.webp",
+        "requiresPrivacyReview": true
+    },
+    {
+        "id": "blood-donation-management",
+        "title": "Blood Donation Management System",
+        "date": "2023-01",
+        "tools": [
+            "Oracle Database Express Edition",
+            "SQL",
+            "ERD Design"
+        ],
+        "repository": "https://github.com/TafhimulHaqueSadi/Database",
+        "detailPage": "projects/blood-donation-management/",
+        "description": [
+            "Group academic database project for blood donors, patients, blood banks and hospitals.",
+            "Documented ER modeling, normalization through 3NF, relational constraints, joins, nested queries, aggregation and views."
+        ],
+        "course": "Introduction to Database",
+        "image": "assets/images/projects/blood-donation-management/er-diagram.webp",
+        "requiresPrivacyReview": true,
+        "projectType": "Group academic database project"
+    }
+]

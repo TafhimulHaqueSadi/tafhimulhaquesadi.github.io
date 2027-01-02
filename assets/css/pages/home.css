@@ -1,0 +1,153 @@
+/* Phase 5.9 | Mineral & Terracotta | Homepage only.
+   Load last, after responsive.css. Use .home-page on <body>.
+   No academic content, external images or JS dependencies. */
+.home-page {
+    --home-banner-ink: var(--brand-ivory);
+    --home-banner-muted: #E9EEE5;
+    --home-banner-label: #E8D6B8;
+    --home-banner-copy-width: 36rem;
+}
+/* 01 | Original banner: artwork is independent of the portrait. */
+.home-page .home-banner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    min-block-size: var(--banner-height);
+    overflow: hidden;
+    background: var(--brand-forest);
+    color: var(--home-banner-ink);
+}
+.home-page .home-banner__art {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url('../../images/design/academic-banner.svg') center / cover no-repeat;
+    pointer-events: none;
+}
+.home-page .home-banner__inner {
+    position: relative;
+    padding-block: var(--space-6);
+    padding-inline-start: calc(var(--sidebar-width) + var(--content-gap));
+}
+.home-page .home-banner__copy {
+    max-inline-size: var(--home-banner-copy-width);
+    padding: var(--space-5) var(--space-6);
+    background: linear-gradient(90deg, #183D38 0%, #183D38eF 80%, #183D3800 100%);
+    border-radius: 0;
+    border-inline-start: 2px solid var(--brand-champagne);
+}
+.home-page .home-banner__label {
+    color: var(--home-banner-label);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-semibold);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    margin-block-end: var(--space-2);
+}
+.home-page .home-banner__title {
+    color: var(--home-banner-ink);
+    font-family: var(--font-heading);
+    font-weight: var(--weight-medium);
+    font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem);
+    line-height: var(--leading-tight);
+    text-wrap: balance;
+    margin-block-end: var(--space-3);
+}
+.home-page .home-banner__description {
+    color: var(--home-banner-muted);
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    margin: 0;
+}
+/* 02 | Sidebar and overlap. No negative offset on the main column. */
+.home-page .home-layout { position: relative; align-items: start; }
+.home-page .home-layout > .profile-sidebar--overlap {
+    position: relative;
+    inset-block-start: auto;
+    margin-block-start: calc(-1 * var(--portrait-overlap));
+    max-block-size: none;
+    overflow: visible;
+    z-index: var(--z-portrait);
+}
+.home-page .profile-portrait {
+    inline-size: min(100%, var(--portrait-width));
+    background: var(--color-portrait-frame);
+    padding: var(--portrait-frame);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-portrait);
+}
+.home-page .profile-portrait img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    object-fit: contain;
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+.home-page .profile-details { gap: var(--space-2); }
+.home-page .profile-name { margin: 0; text-wrap: balance; }
+.home-page .profile-role { color: var(--color-accent); }
+.home-page .home-affiliation { font-size: var(--text-base); color: var(--color-text-secondary); }
+.home-page .home-profile-actions { display: grid; gap: var(--space-2); max-inline-size: var(--portrait-width); }
+.home-page .home-profile-note { font-size: var(--text-sm); color: var(--color-text-secondary); margin-block-start: var(--space-4); }
+/* 03 | Academic reading area, editorial rhythm and headings. */
+.home-page .home-main { padding-block: var(--space-10) var(--spacing-section); min-inline-size: 0; }
+.home-page .home-main .academic-section + .academic-section { margin-block-start: var(--spacing-section); }
+.home-page .home-main .section-heading { margin-block-end: var(--space-5); }
+.home-page .home-main .section-title { display: inline; text-wrap: balance; }
+.home-page .home-about .page-title { margin-block: var(--space-2) var(--space-4); }
+/* 04 | Only the three approved editorial sections. */
+.home-page .home-about .academic-biography { max-inline-size: var(--reading-measure); }
+.home-page .home-main .academic-section + .academic-section { border-block-start: 1px solid var(--color-divider); padding-block-start: var(--space-8); }
+.home-page .home-interests .interest-list--editorial { gap: var(--space-3) var(--space-6); }
+.home-page .home-skills .skill-groups { max-inline-size: 100%; }
+.home-page .home-main a { text-underline-offset: .2em; }
+.home-page .profile-sidebar { overflow-wrap: anywhere; }
+.home-page .home-banner__inner { min-inline-size: 0; }
+.home-page .home-banner__copy { overflow-wrap: anywhere; }
+/* 05 | Responsive geometry: shared dimensions come from variables.css. */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .home-page .home-banner__copy { padding: var(--space-4); }
+    .home-page .home-banner__title { font-size: clamp(1.5rem, 3vw, 2rem); }
+    .home-page .home-main { padding-block-start: var(--space-6); }
+    .home-page .home-interests .interest-list--editorial { grid-template-columns: minmax(0,1fr); }
+}
+@media screen and (max-width: 767px) {
+    .home-page .home-banner__inner { padding-inline-start: 0; padding-block: var(--space-3) calc(var(--portrait-overlap) + var(--space-3)); }
+    .home-page .home-banner__copy { padding: var(--space-2) var(--space-3); max-inline-size: 100%; background: #183D38eF; }
+    .home-page .home-banner__title { font-size: clamp(1.35rem, 5vw, 1.85rem); margin-block-end: var(--space-1); }
+    .home-page .home-banner__description { font-size: var(--text-sm); }
+    .home-page .home-banner__art { background-position: 66% center; }
+    .home-page .profile-portrait { margin-inline: auto; }
+    .home-page .profile-details { text-align: center; }
+    .home-page .home-profile-actions { margin-inline: auto; }
+    .home-page .home-profile-note { text-align: center; }
+    .home-page .home-main { padding-block-start: var(--space-2); }
+    .home-page .home-main .academic-section + .academic-section { padding-block-start: var(--space-5); }
+    .home-page .home-interests .interest-list--editorial { grid-template-columns: minmax(0,1fr); }
+}
+@media screen and (max-width: 380px) {
+    .home-page .home-banner__label { letter-spacing: .06em; }
+    .home-page .home-banner__description { line-height: 1.35; }
+}
+@media (forced-colors: active) {
+    .home-page .home-banner, .home-page .home-banner__copy { background: Canvas; color: CanvasText; }
+    .home-page .home-banner__art { display: none; }
+    .home-page :is(.home-banner__title,.home-banner__label,.home-banner__description) { color: CanvasText; }
+    .home-page .profile-portrait { border: 1px solid CanvasText; }
+}
+@media print {
+    .home-page .home-banner { display: none !important; }
+    .home-page .home-layout > .profile-sidebar--overlap { position: static; margin: 0; z-index: auto; }
+    .home-page .profile-portrait { box-shadow: none; max-inline-size: 110px; }
+    .home-page .home-main { padding: 0; }
+    .home-page .home-profile-actions { display: none; }
+    .home-page .home-main .academic-section + .academic-section { margin-block-start: 18pt; }
+}
+
+/* Five research domains: two columns on desktop, one on smaller devices. */
+@media screen and (min-width: 1025px) {
+ .home-page .home-interests .interest-list--editorial { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
